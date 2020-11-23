@@ -13,6 +13,9 @@ Welcome to the frontend-applications wiki!
 * Map example svelte: https://geoexamples.com/other/2019/12/08/mapping-svelte.html
 * Voorbeeld Gijs: https://github.com/gijslaarman/d3-svelte
 
-# Svelte reactivity
+# Svelte reactivity met Select
 * Doorgeven Selection vanuit component: https://linguinecode.com/post/pass-input-value-from-child-component-to-parent-component
 * ^ En: https://svelte.dev/tutorial/select-bindings
+
+# Barchart example
+* https://codepen.io/bclinkinbeard/pen/aqOLNq?editors=1010
