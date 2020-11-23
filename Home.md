@@ -5,6 +5,7 @@ Welcome to the frontend-applications wiki!
 
 * Svelte tutorial: https://svelte.dev/blog/svelte-for-new-developers t/m 8
 * Deze template: https://github.com/sveltejs/template
+* Lifecycle: https://svelte.dev/tutorial/onmount
 
 
 # Svelte met D3
