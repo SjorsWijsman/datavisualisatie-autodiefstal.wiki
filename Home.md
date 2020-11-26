@@ -3,8 +3,7 @@ Deze wiki beschrijft mijn proces tijdens de het Frontend Applications vak. Deze 
 # Bronnen:
 
 
-## Svelte opzetten
-* Deze template: https://github.com/sveltejs/template
+
 
 ## Code omzetten naar Svelte
 * Line chart example svelte: https://svelte.dev/repl/8722c32f4e1a44a98e3a3fc8a095b2d7?version=3.5.3
