@@ -1,9 +1,7 @@
 Deze wiki beschrijft mijn proces tijdens de het Frontend Applications vak. Deze wiki is een vervolg op mijn wiki over Functional Programming en Frontend Data ([hier](https://github.com/SjorsWijsman/frontend-data/wiki) te vinden)
 
 # Bronnen:
-## Svelte leren
-* Svelte tutorial: https://svelte.dev/blog/svelte-for-new-developers
-* Lifecycle: https://svelte.dev/tutorial/onmount
+
 
 ## Svelte opzetten
 * Deze template: https://github.com/sveltejs/template
